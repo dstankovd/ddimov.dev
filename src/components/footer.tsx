@@ -6,7 +6,7 @@ export default function Footer() {
     { href: "https://github.com/dstankovd", label: "github" },
     {
       href: "https://www.linkedin.com/in/dimitar-dimov-0b9117225/",
-      label: "linked",
+      label: "LinkedIn",
     },
     { href: "mailto:dstankovd@gmail.com", label: "Email" },
   ];

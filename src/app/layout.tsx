@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/header";
 import Footer from "@/components/footer";
@@ -9,6 +10,14 @@ import Script from "next/script";
 const poppins = Poppins({
   weight: "500",
   subsets: ["latin", "latin-ext"],
+});
+
+const asgard = localFont({
+  src: "../fonts/asgard-trial-wide-fat-italic.woff2",
+  weight: "900",
+  style: "normal",
+  variable: "--font-asgard",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -21,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | Dimitar Dimov",
   },
   description:
-    "Backend architect at Dreamshot, where we create online games and innovative products.",
+    "Backend architect at Wildcard, where we create online games and innovative products.",
 };
 
 export default function RootLayout({
@@ -32,7 +41,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${poppins.className} antialiased bg-background text-foreground`}
+        className={`${poppins.className} ${asgard.variable} antialiased bg-background text-foreground`}
       >
         <Script
           defer

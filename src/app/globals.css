@@ -82,3 +82,34 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+.brand-link {
+  display: inline-block;
+  padding: 5px 8px;
+  white-space: nowrap;
+  border-radius: 30px;
+  background-color: #00ffa6;
+  color: #1b1b1b;
+  font-family: var(--font-asgard), sans-serif;
+  font-style: normal;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  line-height: 1.2;
+  text-decoration: none;
+  vertical-align: baseline;
+  transition:
+    color 0.2s cubic-bezier(0.44, 0, 0.56, 1),
+    background-color 0.2s cubic-bezier(0.44, 0, 0.56, 1),
+    border-radius 0.2s cubic-bezier(0.44, 0, 0.56, 1);
+}
+
+.brand-link:hover {
+  background-color: #1b1b1b;
+  color: #f4f9e8;
+  border-radius: 24px;
+}
+
+.brand-link:focus-visible {
+  outline: 2px solid #1b1b1b;
+  outline-offset: 2px;
+}

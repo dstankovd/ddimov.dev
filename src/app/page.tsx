@@ -1,19 +1,4 @@
-import { Card } from "@/components/ui/card";
 import Image from "next/image";
-
-const projects = [
-  {
-    title: "Write or fade",
-    description: "A writing app that fades your text if you stop typing.",
-    href: "http://write-or-fade.ddimov.dev/",
-  },
-  {
-    title: "Guess that country",
-    description:
-      "World capitals and flags quiz. Fun and fast, built with Next.js.",
-    href: "http://guess-the-country.ddimov.dev/",
-  },
-];
 
 export default function Home() {
   return (
@@ -33,20 +18,14 @@ export default function Home() {
           <p className="text-muted-foreground">
             Backend architect at{" "}
             <a
-              href="https://dreamshot.bg"
-              target="blank"
-              className="text-primary underline-offset-4 hover:underline"
+              href="https://wildcard.bg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="brand-link"
             >
-              Dreamshot
-            </a>
-            , where we create online games and innovative products. In my free
-            time I&apos;m working on:
+              Wildcard
+            </a>{", where we create online games and innovative products."}
           </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
-            {projects.map((project, i) => (
-              <Card key={i} {...project}></Card>
-            ))}
-          </div>
         </div>
       </section>
     </div>
