@@ -11,7 +11,7 @@ export function Card({
   href: string;
 }) {
   return (
-    <Link href={href} target="_blank">
+    <Link href={href} target="_blank" rel="noopener noreferrer">
       <div className="p-6 w-full relative border rounded-md border-border/25 bg-card hover:border-border hover:cursor-pointer text-muted-foreground">
         <h3 className="text-md mb-1 text-foreground">{title}</h3>
         <p className="text-sm">{description}</p>
