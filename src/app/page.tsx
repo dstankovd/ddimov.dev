@@ -1,4 +1,14 @@
+import { Card } from "@/components/ui/card";
 import Image from "next/image";
+
+const projects = [
+  {
+    title: "Mameori",
+    description:
+      "A free browser studio for small books and framed pictures from your photos.",
+    href: "https://mameori.com",
+  },
+];
 
 export default function Home() {
   return (
@@ -24,8 +34,15 @@ export default function Home() {
               className="brand-link"
             >
               Wildcard
-            </a>{", where we create online games and innovative products."}
+            </a>
+            , where we create online games and innovative products. In my free
+            time I&apos;m working on:
           </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
+            {projects.map((project, i) => (
+              <Card key={i} {...project}></Card>
+            ))}
+          </div>
         </div>
       </section>
     </div>
